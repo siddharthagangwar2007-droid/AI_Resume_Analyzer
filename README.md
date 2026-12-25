@@ -48,3 +48,11 @@ Siddhartha Gangwar
 B.Tech CSE – Artificial Intelligence & Machine Learning
 
 GitHub: "siddharthagangwar2007-droid" (https://github.com/siddharthagangwar2007-droid)
+
+## 📸 Project Screenshots
+
+### Home Page
+![Home Page](screenshots/home.png)
+
+### Analysis Results
+![Analysis Results](screenshots/results.png)
